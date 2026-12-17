@@ -32,4 +32,4 @@ This repository contains the core code of the audio drip-feed and the user-exper
 | Switch | Effect |
 |---|---|
 | `-AlexBypassRingBuffer` | Naive direct forwarding: each network chunk goes straight to both consumers (ablation, Table 3) |
-| `-AlexAudioLead=<seconds>` | Audio lead (default 0.15; 0 disables it) |
+| `-AlexAudioLead=<seconds>` | Audio lead (default 0.15; 0 disables it), Paper uses 0|
